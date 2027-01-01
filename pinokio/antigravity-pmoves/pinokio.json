@@ -1,0 +1,4 @@
+{
+  "title": "Antigravity PMOVES",
+  "description": "Mesh-portable Antigravity CLI & local Ollama/vLLM/TensorZero runner (PMOVES fork). Deployable to PINOKIO_HOME/plugin/antigravity-pmoves across every fleet node."
+}
